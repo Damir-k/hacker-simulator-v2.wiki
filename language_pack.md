@@ -1,9 +1,9 @@
-# Languagepack
-Languagepack is a [.json file](https://wikipedia.org/wiki/JSON) that contains the information about the text used in the game.
+# Language_pack
+Language_pack is a [.json file](https://wikipedia.org/wiki/JSON) that contains the information about the text used in the game.
 
 
-## How to create a custom languagepack
-In this tutorial I will show the steps needed to create your languagepack.
+## How to create a custom language_pack
+In this tutorial I will show the steps needed to create your language_pack.
 ### 1. Choose your language.
 First make sure your custom language is supported by [utf-8 encoding](https://wikipedia.org/wiki/UTF-8).
 ### 2. Create file.
@@ -15,7 +15,7 @@ File name **MUST**:
 
 Here are some examples of possible file names:
 
-0_eng.json, 1_rus.json, 2_french.json, 2005_Damir.json
+0_english.json, 1_русский.json, 2_français.json
 
 **Please note**: an inappropriate file name may cause the game to crash at any moment.
 ### 3. Translate!
@@ -32,7 +32,7 @@ Let's take a look at the original 0_eng.json (this is what it looked like at the
 }
 ```
 As you can see, the file consists of pairs of "key": "value" separated by commas. What you need to do is change the values. All keys must be the same, otherwise IndexError will occur.
-The following is an example of a Spanish languagepack (I don't know Spanish, this is google translated):
+The following is an example of a Spanish language_pack (I don't know Spanish, this is google translated):
 
 ```
 {
@@ -46,5 +46,5 @@ The following is an example of a Spanish languagepack (I don't know Spanish, thi
 }
 ```
 
-Once you have done all of the steps listed above, your languagepack will show up in the game. Enjoy!
+Once you have done all of the steps listed above, your language_pack will show up in the game. Enjoy!
 
