@@ -7,7 +7,7 @@ In this tutorial I will show the steps needed to create your languagepack.
 ### 1. Choose your language.
 First make sure your custom language is supported by [utf-8 encoding](https://wikipedia.org/wiki/UTF-8).
 ### 2. Create file.
-File name MUST:
+File name **MUST**:
 
 * start with any number, followed by an "_" (don't choose any numbers that are already used by other languagepacks in your folder). 
 * have a custom name after the "**_**" (note that the custom name **MUST NOT** contain characters such as "." or "**_**")
