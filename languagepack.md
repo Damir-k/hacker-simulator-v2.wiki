@@ -1,29 +1,25 @@
-# languagepack
-languagepack is [json file](https://wikipedia.org/wiki/JSON) that have information about text, that will be shown in game.
+# Languagepack
+Languagepack is a [.json file](https://wikipedia.org/wiki/JSON) that contains the information about the text used in the game.
 
 
-## How to create custom languagepack
-In this tutorial i will show steps needed to create your languagepack.
+## How to create a custom languagepack
+In this tutorial I will show the steps needed to create your languagepack.
 ### 1. Choose your language.
-Make sure your custom language exist in [utf-8 encoding](https://wikipedia.org/wiki/UTF-8).
-### 2. Create file
+First make sure your custom language is supported by [utf-8 encoding](https://wikipedia.org/wiki/UTF-8).
+### 2. Create file.
 File name MUST:
 
-* start with any number. (don't choose numbers that already used by any languagepack in your folder) 
-* have _ (underscore) after chosen number.
-* have custom name after underscore 
-* be .json (obviously) 
+* start with any number, followed by an "_" (don't choose any numbers that are already used by other languagepacks in your folder). 
+* have a custom name after the "_" (note that the custom name **MUST NOT** contain characters such as "." or "_")
+* end with ".json" (obviously) 
 
-And MUST NOT:
+Here are some examples of possible file names:
 
-* have underscore anywhere else, but after custom number
-* have dot (.) anywhere else, but before "json"
+0_eng.json, 1_rus.json, 2_french.json, 2005_Damir.json
 
-ex. 0_eng.json, 1_rus.json, 2_french.json, 2005_Damir.json
-
-Otherwise game can crash at any moment
+**Please note**: an inappropriate file name may cause the game to crash at any moment.
 ### 3. Translate!
-Lets take a look on original 0_eng.json: at the beginning of this project it looked like this:
+Let's take a look at the original 0_eng.json (this is what it looked like at the beginning of the project, at least):
 ```
 {
     "yes": "yes",
@@ -31,12 +27,12 @@ Lets take a look on original 0_eng.json: at the beginning of this project it loo
     "0": "Create new save [1]",
     "1": "Load existing save [2]",
     "2": "Choose your save name",
-    "3": "This save already exist. Overwrite save? [yes/no]",
-    "4": "Choose your save"
+    "3": "This save already exists. Overwrite? [yes/no]",
+    "4": "Select your save"
 }
 ```
-As you see, file consist of pairs of "key": "value" separated by comma. What you need to do is change values. All keys must be the same, or IndexError will occur.
-This is example of Spanish languagepack: (I don't know Spanish, this is google translated)
+As you can see, the file consists of pairs of "key": "value" separated by commas. What you need to do is change the values. All keys must be the same, otherwise IndexError will occur.
+The following is an example of a Spanish languagepack (I don't know Spanish, this is google translated):
 
 ```
 {
@@ -50,5 +46,5 @@ This is example of Spanish languagepack: (I don't know Spanish, this is google t
 }
 ```
 
-After you have done all of this, your languagepack will be shown in the game. Enjoy!
+Once you have done all of the steps listed above, your languagepack will show up in the game. Enjoy!
 
