@@ -10,7 +10,7 @@ First make sure your custom language is supported by [utf-8 encoding](https://wi
 File name MUST:
 
 * start with any number, followed by an "_" (don't choose any numbers that are already used by other languagepacks in your folder). 
-* have a custom name after the "_" (note that the custom name **MUST NOT** contain characters such as "." or "_")
+* have a custom name after the "**_**" (note that the custom name **MUST NOT** contain characters such as "." or "**_**")
 * end with ".json" (obviously) 
 
 Here are some examples of possible file names:
